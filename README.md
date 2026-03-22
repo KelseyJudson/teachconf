@@ -1,4 +1,4 @@
-# Sunshine
+# teachconf
 
 Contributors:
 
